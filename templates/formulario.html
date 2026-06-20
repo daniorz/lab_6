@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <h2>Actualizar Perfil</h2>
+        <form method="POST" action="/actualizar">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="text" name="nombre">
+            <button type="submit">Actualizar</button>
+        </form>
+    </head>
+</html>
+
+<!--
+<html>
+    <head>
+        <h2>Actualizar Perfil</h2>
+        <form method="POST" action="/actualizar">
+            <input type="text" name="nombre" placeholder="Nuevo nombre">
+            <button type="submit">Actualizar</button>
+        </form>
+    </head>
+</html>
+-->
